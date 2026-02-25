@@ -1,0 +1,22 @@
+# Build output
+build/
+out/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Runtime artifacts
+hack-trax.exe
+imgui.ini
+hack-trax-config.json
+
+# vcpkg installed packages
+vcpkg_installed/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
